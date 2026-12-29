@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.340 --> 00:00:02.900
+Applications often need to share information.
+
+00:00:03.340 --> 00:00:07.200
+A website might request data from a server, an application might load
+
+00:00:07.240 --> 00:00:10.840
+its settings, or two services might need to exchange data.
+
+00:00:12.591 --> 00:00:18.271
+JSON, short for JavaScript Object Notation, is a lightweight, text-based format
+
+00:00:18.311 --> 00:00:20.871
+that gives that information a consistent structure.
+
+00:00:23.249 --> 00:00:27.469
+Although JSON originated from JavaScript, it is language-independent.
+
+00:00:27.969 --> 00:00:31.969
+A service built in one language can send JSON, and an application
+
+00:00:32.029 --> 00:00:33.529
+built in another can read it.
+
+00:00:35.716 --> 00:00:40.556
+That's why you'll find JSON in API responses, configuration files, and
+
+00:00:40.616 --> 00:00:42.576
+communication between applications.
