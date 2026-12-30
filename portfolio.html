@@ -1,14 +1,26 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="David Harmon, instructional designer specializing in technical eLearning, AI-enabled learning development, and multimedia production."><title>Portfolio | David Harmon</title><link rel="stylesheet" href="assets/portfolio.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="David Harmon, instructional designer specializing in technical eLearning, AI-enabled learning development, and multimedia production."><title>Portfolio | David Harmon</title><link rel="stylesheet" href="assets/portfolio.css"><style>
+.page-work .feature-card{grid-column:1/-1}
+@media(min-width:761px){
+.page-work .feature-card{display:grid;grid-template-columns:43% 1fr}
+.page-work .feature-preview{aspect-ratio:auto;position:relative}
+.page-work .feature-preview img{position:absolute;inset:0}
+.page-work .feature-body{align-self:center;padding:clamp(24px,3vw,42px)}
+}
+</style></head>
 <body><a href="#main" class="skip">Skip to content</a>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="index.html" aria-label="David Harmon, home"><span class="mark" aria-hidden="true">DH</span><span>David Harmon<small>Instructional Designer</small></span></a>
 <nav class="nav" aria-label="Main navigation"><a data-nav="home" href="index.html">Home</a><a data-nav="portfolio" href="portfolio.html" aria-current="page">Portfolio</a><a data-nav="about" href="about.html">About</a><a class="nav-contact" href="https://www.linkedin.com/in/davidharmonid/" target="_blank" rel="noopener noreferrer">Contact <span aria-hidden="true">↗</span></a></nav>
 </div></header><main id="main" tabindex="-1"><section class="page-intro"><div class="container"><h1>Portfolio</h1><p class="intro-copy">Case studies spanning technical certification training, interactive eLearning, AI-enabled development, and instructional video production.</p></div></section>
-    <section class="page-work" aria-label="Project case studies"><div class="container work-grid"><article class="project-card">
-    <a class="card-visual" href="ckne.html" aria-label="View Certified Kubernetes Network Engineer Pathway"><img loading="lazy" src="assets/ckne-cover.webp" alt="Illustration of connected Kubernetes network nodes in a blue cloudscape"></a>
-    <div class="project-info"><p class="project-tag">Certification pathway</p><h2><a href="ckne.html">Certified Kubernetes Network Engineer Pathway</a></h2><p>Five technical courses, designed and developed with an AI-first writing process and SME validation.</p><a class="project-link" href="ckne.html" aria-label="View case study: Certified Kubernetes Network Engineer Pathway">View case study <span aria-hidden="true">↗</span></a></div>
-    </article><article class="project-card">
+    <section class="page-work" aria-label="Project case studies"><div class="container work-grid"><article class="feature-card" aria-labelledby="feature-title">
+      <a href="ckne.html" class="feature-preview" aria-label="View the CKNE case study"><img fetchpriority="high" class="ckne-cover" src="assets/ckne-cover.webp" alt="Illustration of connected Kubernetes network nodes in a blue cloudscape"></a>
+      <div class="feature-body"><div class="feature-meta"><span class="feature-kicker">Featured project</span><span class="feature-date">The Linux Foundation Education · 2026</span></div>
+      <h2 id="feature-title">Certified Kubernetes Network Engineer Pathway</h2>
+      <p>I turned technical design documents into five courses on Kubernetes networking, using AI to draft lessons and working with subject matter experts to verify technical accuracy.</p>
+      <div class="mini-facts"><span>5 courses</span><span>4 months</span></div><a class="button primary" href="ckne.html">Explore the case study</a></div>
+    </article>
+<article class="project-card">
     <a class="card-visual" href="ai-workflows.html" aria-label="View From Technical Content to Course-Ready Material"><div class="visual-illustration agent-art" aria-hidden="true"><span class="art-step">Discover &amp; evaluate</span><span class="art-step human">Designer review &amp; approval</span><span class="art-step final">Course-ready handoff</span></div></a>
     <div class="project-info"><p class="project-tag">AI workflow implementation</p><h2><a href="ai-workflows.html">From Technical Content to Course-Ready Material</a></h2><p>An implemented agent workflow for content discovery, designer approval and course-ready development packages.</p><a class="project-link" href="ai-workflows.html" aria-label="View case study: From Technical Content to Course-Ready Material">View case study <span aria-hidden="true">↗</span></a></div>
     </article><article class="project-card">
