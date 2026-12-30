@@ -1,1 +1,0 @@
-const fontsList = ["assets/fonts/LF_Fonts.ttf","assets/fonts/LF_Fonts-Italic.ttf","assets/fonts/LF_Fonts-Bold.ttf"];
