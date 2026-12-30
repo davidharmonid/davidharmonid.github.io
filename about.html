@@ -1,10 +1,41 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="David Harmon, instructional designer specializing in technical eLearning, AI-enabled learning development, and multimedia production."><title>About | David Harmon</title><link rel="stylesheet" href="assets/portfolio.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="David Harmon, instructional designer specializing in technical eLearning, AI-enabled learning development, and multimedia production."><title>About | David Harmon</title><link rel="stylesheet" href="assets/portfolio.css"><style>
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,33%);align-items:center;gap:6%;padding-bottom:54px}
+.bio img{width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow);display:block}
+.bio p:not(.eyebrow),.personal p{color:var(--muted);font-size:clamp(16px,1.4vw,18px);line-height:1.65;margin:0 0 14px;max-width:68ch}
+.principles{background:var(--navy);padding:46px 0;color:white}
+.principles h2,.personal h2{font-size:clamp(28px,3.5vw,39px);margin-bottom:24px}
+.principles-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.principles-grid article{background:#ffffff09;border:1px solid #ffffff30;padding:24px;border-radius:16px;display:flex;flex-direction:column}
+.principles-grid h3{color:white;font-size:21px;line-height:1.25;margin:0 0 12px}
+.principles-grid p{color:#e0edeb;margin:0 0 20px;line-height:1.65}
+.principles-grid a{margin-top:auto;color:#b7e2cf;font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.about-experience{padding-top:50px}
+.personal{padding:36px 0;border-top:1px solid var(--line)}
+.personal h2{margin-bottom:12px}
+@media(max-width:850px){.principles-grid{grid-template-columns:1fr;gap:14px}.bio{grid-template-columns:1fr;gap:24px;padding-bottom:32px}.bio img{grid-row:1;width:min(55vw,240px);justify-self:center}.about-experience,.principles{padding-top:34px}}
+</style></head>
 <body><a href="#main" class="skip">Skip to content</a>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="index.html" aria-label="David Harmon, home"><span class="mark" aria-hidden="true">DH</span><span>David Harmon<small>Instructional Designer</small></span></a>
 <nav class="nav" aria-label="Main navigation"><a data-nav="home" href="index.html">Home</a><a data-nav="portfolio" href="portfolio.html">Portfolio</a><a data-nav="about" href="about.html" aria-current="page">About</a><a class="nav-contact" href="https://www.linkedin.com/in/davidharmonid/" target="_blank" rel="noopener noreferrer">Contact <span aria-hidden="true">↗</span></a></nav>
-</div></header><main id="main" tabindex="-1"><section class="page-intro about-head"><div class="container"><h1>About me</h1><p class="intro-copy">I bring together instructional design, a background in teaching and film production, and technical learning development. Today, my work focuses on making complex material practical and accessible, while using AI thoughtfully to improve how learning is developed.</p><div class="about-actions"><a class="button primary" href="https://www.linkedin.com/in/davidharmonid/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="button secondary" href="assets/David-Harmon-Resume.pdf" download="David-Harmon-Resume.pdf">Download résumé (PDF)</a></div></div></section><section class="section experience about-experience" id="about-experience" aria-labelledby="experience-title">
+</div></header><main id="main" tabindex="-1"><section class="page-intro" aria-labelledby="bio-title">
+<div class="container bio"><div>
+<p class="eyebrow">About me</p>
+<h1 id="bio-title">Hi, I’m David.</h1>
+<p>I spent more than a decade in education, including teaching math and science. When a student got stuck, one of my favorite parts of the job was finding another way to explain an idea.</p>
+<p>My background in film production gave me another way to do that. Sometimes a diagram makes the connection. Other times, it helps to pause a demonstration right before a decision and ask, “What would you try next?”</p>
+<p>Today I design technical training at The Linux Foundation, from short interactive lessons to a five-course Kubernetes networking pathway. I also build AI workflows to help with research and course development.</p>
+<div class="about-actions"><a class="button primary" href="portfolio.html">View my portfolio <span aria-hidden="true">↗</span></a><a class="button secondary" href="assets/David-Harmon-Resume.pdf" download="David-Harmon-Resume.pdf">Download résumé (PDF)</a></div>
+</div><img src="assets/david-harmon.webp" width="400" height="400" alt="David Harmon" fetchpriority="high"></div></section>
+<section class="principles" id="approach" aria-labelledby="approach-title"><div class="container">
+<h2 id="approach-title">How I design learning</h2>
+<div class="principles-grid">
+<article><h3>Make complex ideas visible</h3><p>In a Kubernetes lesson, learners change the state of a pod and see whether it can receive traffic. Putting those changes side by side makes the relationship easier to see.</p><a href="ckne.html">Explore the CKNE pathway</a></article>
+<article><h3>Give learners a decision</h3><p>A caller says they’re from your bank. Do you share your information? In <em>Keep Your Money!</em>, older adults practice responding to situations like this with game show winnings at stake.</p><a href="keep-your-money.html">See the game show</a></article>
+<article><h3>Use AI with purpose</h3><p>I built an AI agent to find technical articles and suggest which ones could become lessons. I review each recommendation and decide what’s worth developing before the agent prepares the course materials.</p><a href="ai-workflows.html">Explore the AI workflow</a></article>
+</div></div></section>
+<section class="section experience about-experience" id="about-experience" aria-labelledby="experience-title">
   <div class="container experience-grid">
     <div>
       <p class="eyebrow">Professional background</p>
@@ -31,25 +62,12 @@
       <div class="skill-group"><strong>AI &amp; automation</strong><div class="chips"><span>Agentic AI workflows</span><span>Generative AI</span><span>Prompt design</span><span>ChatGPT</span><span>Claude</span></div></div>
       <div class="skill-group"><strong>eLearning development</strong><div class="chips"><span>Rise 360</span><span>Storyline</span><span>Mindsmith</span><span>HTML</span><span>SCORM</span><span>Thought Industries</span><span>edX</span></div></div>
       <div class="skill-group"><strong>Multimedia</strong><div class="chips"><span>Canva</span><span>Camtasia</span><span>Premiere Pro</span><span>Audiate</span><span>ElevenLabs</span></div></div>
-      <div class="education"><strong>University of North Carolina Wilmington</strong><p>M.S., Instructional Technology · 2024<br>B.A., Film Studies (Production) · 2002</p></div>
+      <div class="education"><h3>Education</h3><strong>University of North Carolina Wilmington</strong><p>M.S., Instructional Technology · 2024<br>B.A., Film Studies (Production) · 2002</p></div>
     </aside>
   </div>
-</section><section class="approach about-approach" id="approach" aria-labelledby="approach-title">
-  <div class="container approach-grid">
-    <div>
-      <p class="eyebrow">My approach</p>
-      <h2 id="approach-title">Clear instruction. Meaningful practice.</h2>
-      <p class="intro">The right learning experience starts with what someone needs to understand or do, not with the tool used to build it.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="step-number" aria-hidden="true">1</span><div><h3>Understand the learning problem</h3><p>Work with subject matter experts and stakeholders to identify relevant knowledge, tasks, and learner needs.</p></div></div>
-      <div class="step"><span class="step-number" aria-hidden="true">2</span><div><h3>Design for application</h3><p>Translate complex concepts into clear explanations, useful interactions, and focused opportunities for practice.</p></div></div>
-      <div class="step"><span class="step-number" aria-hidden="true">3</span><div><h3>Build, review, and improve</h3><p>Use effective authoring tools, AI-assisted workflows, accessibility checks, and quality assurance while maintaining human oversight.</p></div></div>
-    </div>
-  </div>
-</section><section class="contact" id="contact" aria-labelledby="contact-title">
+</section><section class="container personal"><h2>Beyond instructional design</h2><p>I enjoy traveling, playing trivia, and working my way through escape rooms. I also like experimenting with new technology, especially when it gives me an idea for something I could build for teachers or students.</p></section><section class="contact" id="contact" aria-labelledby="contact-title">
   <div class="container contact-inner">
-    <div><h2 id="contact-title">Let's connect.</h2><p>I'm interested in thoughtful approaches to technical training, learning technology, and the possibilities of AI in instructional design.</p></div>
+    <div><h2 id="contact-title">Let's connect.</h2><p>I’d love to compare notes on technical training, interactive learning, or how you’re using AI in course design.</p></div>
     <a class="button primary" href="https://www.linkedin.com/in/davidharmonid/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
   </div>
 </section></main><footer class="footer"><div class="container footer-inner"><span>© 2026 David Harmon</span><div class="footer-links"><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><button type="button" class="back-top">Back to top ↑</button></div></div></footer><script>(function(){document.querySelectorAll('.back-top').forEach(function(b){b.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});});})();</script></body></html>
